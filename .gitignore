@@ -1,0 +1,36 @@
+reports*/
+__pycache__/
+*.pyc
+.venv/
+*.jtl
+.idea/
+
+# Local environments
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# JMeter generated files
+reports/
+*.jtl
+*.log
+jmeter.log
+
+# IDE
+.idea/
+.vscode/
+
+# Operating system
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak

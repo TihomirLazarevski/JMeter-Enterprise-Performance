@@ -1,0 +1,2 @@
+# Performance strategy
+Run smoke first, then baseline, then other profiles on an isolated machine. Record CPU, RAM, Java version and JMeter version. Repeat each profile three times with identical configuration. Compare healthy, degraded and optimized modes; report observed measurements, not assumed improvements. Separate client-side saturation from server bottlenecks. The demo uses fixed synthetic delays and has no persistent database. Never redirect load to a third-party service.
